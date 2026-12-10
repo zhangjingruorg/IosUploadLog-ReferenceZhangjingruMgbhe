@@ -1,0 +1,1 @@
+/Users/runner/work/ReferenceZhangjingruMgbhe/ReferenceZhangjingruMgbhe/ReferenceZhangjingruMgbhe.xcodeproj: error: Provisioning profile "appstore-com.translation.offline.mist-20261210220631443" doesn't include the com.apple.developer.group-session entitlement. (in target 'ReferenceZhangjingruMgbhe' from project 'ReferenceZhangjingruMgbhe')

@@ -1,0 +1,35 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/ReferenceZhangjingruMgbhe/ReferenceZhangjingruMgbhe/ReferenceZhangjingruMgbhe.xcworkspace
+
+Information about workspace "ReferenceZhangjingruMgbhe":
+    Schemes:
+        GoogleDataTransport
+        GoogleDataTransport-GoogleDataTransport_Privacy
+        GoogleMLKit
+        GoogleToolboxForMac
+        GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy
+        GoogleToolboxForMac-GoogleToolboxForMac_Privacy
+        GoogleUtilities
+        GoogleUtilities-GoogleUtilities_Privacy
+        GTMSessionFetcher
+        GTMSessionFetcher-GTMSessionFetcher_Core_Privacy
+        MLKitCommon
+        MLKitNaturalLanguage
+        MLKitTranslate
+        MLKitTranslate-MLKitTranslate_resource
+        nanopb
+        nanopb-nanopb_Privacy
+        NXStoreKit
+        Pods-ReferenceZhangjingruMgbhe
+        Pods-ReferenceZhangjingruMgbhe_Test
+        Pods-ReferenceZhangjingruMgbheTests
+        PromisesObjC
+        PromisesObjC-FBLPromises_Privacy
+        ReferenceZhangjingruMgbhe
+        ReferenceZhangjingruMgbhe_Test
+        ReferenceZhangjingruMgbheWatch
+        SSZipArchive
+        SSZipArchive-SSZipArchive
+        UMCommon
+        UMDevice
+
