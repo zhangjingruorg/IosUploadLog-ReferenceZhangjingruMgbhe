@@ -1,0 +1,4 @@
+已更新 TargetAttributes 手动签名 target=1
+已更新签名配置：com.translation.offline.mist(2)；手动签名 target=1；项目级清理=0；xcconfig=0
+手动签名校验通过：
+target=ReferenceZhangjingruMgbhe config=Debug bundleId=com.translation.offline.mist profileUuid=04a3ac5e-0aee-453c-94a1-8c5fbda86631 profileName=appstore-com.translation.offline.mist-20261211060352106 team=QAMFPK9TW6 identity=Apple Distribution: EINSELECTION LIMITED (QAMFPK9TW6)

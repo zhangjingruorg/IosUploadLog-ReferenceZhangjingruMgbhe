@@ -1,0 +1,4 @@
+Bundle ID 资源匹配：com.translation.offline.mist -> LBA29ZF776
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.translation.offline.mist profile=appstore-com.translation.offline.mist-20261211060352106 [id=WNBTH7VG77] uuid=04a3ac5e-0aee-453c-94a1-8c5fbda86631
+签名 bundleIds: com.translation.offline.mist(appstoreconnect, uuid=04a3ac5e-0aee-453c-94a1-8c5fbda86631)
